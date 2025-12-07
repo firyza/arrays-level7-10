@@ -1,0 +1,30 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+void edediHendesiOrta(int a[], int n) {
+    int maxEl = a[0];
+    int minEl = a[0];
+
+    for (int i = 1; i < n; i++) {
+        if (a[i] > maxEl) maxEl = a[i];
+        if (a[i] < minEl) minEl = a[i];
+    }
+
+    double edediOrta = (maxEl + minEl) / 2.0;
+
+    double hendesiOrta = sqrt(maxEl * minEl);
+
+    cout << "Maksimum: " << maxEl << endl;
+    cout << "Minimum: " << minEl << endl;
+    cout << "Ededi orta: " << edediOrta << endl;
+    cout << "Hendesi orta: " << hendesiOrta << endl;
+}
+
+int main() {
+    int a[25] = {5, 12, 3, 20, 8, 15, 7, 2, 11, 9,
+                 6, 14, 18, 1, 19, 4, 10, 13, 16, 17,
+                 21, 22, 23, 24, 25};
+
+    edediHendesiOrta(a, 25);
+}

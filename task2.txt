@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int smallestPositive(int a[], int n) {
+    int minPos = -1; 
+
+    for (int i = 0; i < n; i++) {
+        if (a[i] > 0) { 
+            if (minPos == -1 || a[i] < minPos) {
+                minPos = a[i];
+            }
+        }
+    }
+    return minPos;
+}
+
+int main() {
+    int a[] = {11, 0, -3, 2, 4, -6, 3, -2};
+    int n = 8;
+
+    cout << "Massivdəki ən kiçik müsbət ədəd: "
+         << smallestPositive(a, n);
+}

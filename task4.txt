@@ -1,0 +1,29 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+void ortaHesabla(int a[]) {
+    double cem = 0;
+    for (int i = 0; i < 10; i++)
+        cem += a[i];
+
+    double edediOrta = cem / 10;
+
+
+    double hasil = 1;
+    for (int i = 10; i < 20; i++)
+        hasil *= a[i];
+
+    double hendesiOrta = pow(hasil, 1.0 / 10);
+
+
+    cout << "Ilk 10 elementin ededi ortasi: " << edediOrta << endl;
+    cout << "Son 10 elementin hendesi ortasi: " << hendesiOrta << endl;
+}
+
+int main() {
+    int a[20] = {1,2,3,4,5,6,7,8,9,10,
+                 1,2,3,4,5,6,7,8,9,10};
+
+    ortaHesabla(a);
+}
